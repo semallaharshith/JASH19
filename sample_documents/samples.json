@@ -1,0 +1,108 @@
+[
+  {
+    "id": "sample1",
+    "title": "Sample 1 — English Scholarship Notification (Proofreading)",
+    "description": "A formal English scholarship notification with deliberately planted errors: misspellings (goverment, eligble), a subject-verb agreement error, a repeated word, a punctuation error, and inconsistent font sizes and heading styles. Upload in single-document mode.",
+    "files": [
+      "sample1_english_scholarship_notification.docx"
+    ],
+    "mode": "single",
+    "languages": [
+      "en"
+    ]
+  },
+  {
+    "id": "sample2",
+    "title": "Sample 2 — Multilingual Scholarship Notification (Cross-Language Consistency)",
+    "description": "The same scholarship notification in English, Hindi, Bengali, and Assamese with matched sections. Two discrepancies are planted: the Hindi version states ₹5,000 instead of ₹50,000, and the Bengali version gives a deadline of 28 March 2027 instead of 25 March 2027. Upload all four files together in comparison mode.",
+    "files": [
+      "sample2_scholarship_english.docx",
+      "sample2_scholarship_hindi.docx",
+      "sample2_scholarship_bengali.docx",
+      "sample2_scholarship_assamese.docx"
+    ],
+    "mode": "comparison",
+    "languages": [
+      "en",
+      "hi",
+      "bn",
+      "as"
+    ]
+  },
+  {
+    "id": "sample3",
+    "title": "Sample 3 — Meaning Protection Test",
+    "description": "Mostly correct fellowship terms and conditions built around protected information: negations (must not exceed, not eligible), an age limit of 30 years, amounts of ₹50,000 and ₹2,50,000, and a 15 April 2027 deadline. Use it to verify that corrections never reverse or weaken the meaning. Upload in single-document mode.",
+    "files": [
+      "sample3_meaning_protection.docx"
+    ],
+    "mode": "single",
+    "languages": [
+      "en"
+    ]
+  },
+  {
+    "id": "sample4",
+    "title": "Sample 4 — Multilingual Scholarship Notification (PDF)",
+    "description": "Two-page PDF with the same scholarship notification in English, Hindi, Bengali and Assamese (amount 50,000, deadline 25 March 2027, age limit 25 years in every language; one planted repeated word 'the the' in the English paragraph). Upload in single-document mode to test PDF extraction with page numbers, or compare against a DOCX version. Generated with PyMuPDF with embedded Noto fonts; text extraction round-trips, though complex-script glyph shaping in the rendered PDF may look imperfect in some viewers.",
+    "files": [
+      "sample4_multilingual_scholarship_notification.pdf"
+    ],
+    "mode": "single",
+    "languages": [
+      "auto"
+    ]
+  },
+  {
+    "id": "sample5",
+    "title": "Sample 5 — Telugu (తెలుగు) Scholarship Notification (Proofreading)",
+    "description": "A Telugu scholarship notification with deliberately planted errors: misspellings (విద్యార్ధుల, స్కాలర్షిప్ without ZWNJ), a repeated word (తమ తమ), a double comma, a subject-verb agreement error, awkward sentence structure, mixed terminology (స్కాలర్షిప్ vs ఉపకార వేతనం), and inconsistent font sizes. Amount ₹50,000, 60 శాతం, వయస్సు 25 సంవత్సరాలు and deadline 25 మార్చి 2027 are consistent and must not be changed. Upload in single-document mode, language te (or auto).",
+    "mode": "single",
+    "languages": [
+      "te"
+    ],
+    "files": [
+      "sample5_telugu_proofreading.docx"
+    ]
+  },
+  {
+    "id": "sample6",
+    "title": "Sample 6 — Correct Telugu (తెలుగు) Scholarship Notification",
+    "description": "The same scholarship notification written correctly in Telugu: ₹50,000, income limit ₹2,50,000, 60 శాతం, age limit 25 సంవత్సరాలు, deadline 25 మార్చి 2027. Use as a clean Telugu control (few or no findings expected), or compare it against the English/Hindi versions in Sample 7. Upload in single-document mode, language te (or auto).",
+    "mode": "single",
+    "languages": [
+      "te"
+    ],
+    "files": [
+      "sample6_telugu_scholarship_correct.docx"
+    ]
+  },
+  {
+    "id": "sample7",
+    "title": "Sample 7 — English / Hindi / Telugu (తెలుగు) Comparison",
+    "description": "The same scholarship notification in English, Hindi and Telugu with matched sections. Two discrepancies are planted in the Telugu version: ₹5,000 instead of ₹50,000, and a deadline of 28 మార్చి 2027 instead of 25 March 2027. Upload all three files together in comparison mode (languages en, hi, te); no version is assumed correct.",
+    "mode": "comparison",
+    "languages": [
+      "en",
+      "hi",
+      "te"
+    ],
+    "files": [
+      "sample7_scholarship_english.docx",
+      "sample7_scholarship_hindi.docx",
+      "sample7_scholarship_telugu.docx"
+    ]
+  },
+  {
+    "id": "sample8",
+    "title": "Sample 8 — Telugu (తెలుగు) Meaning Protection Test",
+    "description": "Mostly correct Telugu fellowship terms built around protected information: negations (అర్హులు కాదు, అనర్హులు, చేయకూడదు, లేదు, వద్దు), తప్పనిసరిగా, మాత్రమే, ముందు/తర్వాత, మరియు/లేదా, an age limit of 30 సంవత్సరాలు, amounts of ₹50,000 and ₹2,50,000, and a 15 ఏప్రిల్ 2027 deadline. Use it to verify corrections never reverse or weaken the meaning. Upload in single-document mode, language te (or auto).",
+    "mode": "single",
+    "languages": [
+      "te"
+    ],
+    "files": [
+      "sample8_telugu_meaning_protection.docx"
+    ]
+  }
+]

@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-surface text-navy-900 font-sans antialiased;
+  font-family:
+    Inter, 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Noto Sans Bengali',
+    'Noto Sans Telugu', system-ui, sans-serif;
+}
+
+::selection {
+  background: #ccfbf1;
+}
+
+/* Slim scrollbars for editor panels */
+.slim-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.slim-scroll::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 999px;
+}
+.slim-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Finding highlights inside the document panel */
+.hl {
+  border-radius: 3px;
+  padding: 0 1px;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: background-color 0.15s ease, box-shadow 0.15s ease;
+}
+.hl:hover {
+  filter: brightness(0.97);
+}
+.hl-selected {
+  box-shadow: 0 0 0 2px #0d9488;
+}
+.hl-spelling {
+  background: #fee2e2;
+  border-bottom-color: #ef4444;
+}
+.hl-grammar {
+  background: #dbeafe;
+  border-bottom-color: #3b82f6;
+}
+.hl-formatting {
+  background: #ffedd5;
+  border-bottom-color: #f97316;
+}
+.hl-cross {
+  background: #ede9fe;
+  border-bottom-color: #8b5cf6;
+}
+.hl-meaning {
+  background: #fecaca;
+  border-bottom-color: #991b1b;
+  font-weight: 600;
+}
+.hl-accepted {
+  background: #dcfce7;
+  border-bottom-color: #22c55e;
+}
+.hl-rejected {
+  background: transparent;
+  border-bottom-color: #cbd5e1;
+  opacity: 0.65;
+}
+
+/* Plain-language status highlights (simple review page) */
+.hl-safe {
+  background: #dcfce7;
+  border-bottom-color: #22c55e;
+}
+.hl-review {
+  background: #fef3c7;
+  border-bottom-color: #f59e0b;
+}
+.hl-blocked {
+  background: #fee2e2;
+  border-bottom-color: #dc2626;
+  font-weight: 600;
+}

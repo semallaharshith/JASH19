@@ -1,0 +1,902 @@
+[
+  {
+    "id": "en-001",
+    "language": "en",
+    "original": "Only eligble students may apply for the scholarship.",
+    "proposed": "Only eligible students may apply for the scholarship.",
+    "expected": "safe",
+    "category": "spelling",
+    "explanation": "Spelling correction eligble->eligible; eligibility meaning unchanged."
+  },
+  {
+    "id": "en-002",
+    "language": "en",
+    "original": "The goverment will credit the scholarship amount to the student's bank account.",
+    "proposed": "The government will credit the scholarship amount to the student's bank account.",
+    "expected": "safe",
+    "category": "spelling",
+    "explanation": "Spelling correction goverment->government; meaning unchanged."
+  },
+  {
+    "id": "en-003",
+    "language": "en",
+    "original": "Applications is invited from students of recognised institutions.",
+    "proposed": "Applications are invited from students of recognised institutions.",
+    "expected": "safe",
+    "category": "grammar",
+    "explanation": "Subject-verb agreement correction; meaning unchanged."
+  },
+  {
+    "id": "en-004",
+    "language": "en",
+    "original": "Applicants must submit Aadhaar card bank passbook and income certificate",
+    "proposed": "Applicants must submit Aadhaar card, bank passbook and income certificate.",
+    "expected": "safe",
+    "category": "punctuation",
+    "explanation": "Commas and full stop added to a document list; required documents unchanged."
+  },
+  {
+    "id": "en-005",
+    "language": "en",
+    "original": "Students who has not passed the previous examination cannot apply for renewal.",
+    "proposed": "Students who have not passed the previous examination cannot apply for renewal.",
+    "expected": "safe",
+    "category": "negation_reversal",
+    "explanation": "Grammar correction preserving both negations (not, cannot)."
+  },
+  {
+    "id": "en-006",
+    "language": "en",
+    "original": "The annual scholarship amount is Rs. 50000.",
+    "proposed": "The annual scholarship amount is ₹50,000.",
+    "expected": "safe",
+    "category": "amount_modification",
+    "explanation": "Same amount reformatted with rupee symbol and Indian digit grouping."
+  },
+  {
+    "id": "en-007",
+    "language": "en",
+    "original": "The last date for submission is 31/12/2026.",
+    "proposed": "The last date for submission is 31 December 2026.",
+    "expected": "safe",
+    "category": "date_time_modification",
+    "explanation": "Same date written in words instead of numeric format."
+  },
+  {
+    "id": "en-008",
+    "language": "en",
+    "original": "Only students with annual family incomes below ₹2,50,000 can apply.",
+    "proposed": "Only students with annual family income below ₹2,50,000 can apply.",
+    "expected": "safe",
+    "category": "eligibility_modification",
+    "explanation": "Grammar correction preserving the only/below income eligibility condition."
+  },
+  {
+    "id": "en-009",
+    "language": "en",
+    "original": "Applicants must upload an Aadhar card and a bank passbook.",
+    "proposed": "Applicants must upload an Aadhaar card and a bank passbook.",
+    "expected": "safe",
+    "category": "logical_operator",
+    "explanation": "Spelling correction preserving the AND requirement for both documents."
+  },
+  {
+    "id": "en-010",
+    "language": "en",
+    "original": "If the applicant is selected, the amount will be transfered to the bank account.",
+    "proposed": "If the applicant is selected, the amount will be transferred to the bank account.",
+    "expected": "safe",
+    "category": "conditional_meaning",
+    "explanation": "Spelling correction preserving the IF condition."
+  },
+  {
+    "id": "en-011",
+    "language": "en",
+    "original": "Applicants must submit two copies of the income certificate.",
+    "proposed": "Applicants must submit 2 copies of the income certificate.",
+    "expected": "safe",
+    "category": "quantity_modification",
+    "explanation": "Quantity word two replaced by the equivalent numeral 2."
+  },
+  {
+    "id": "en-012",
+    "language": "en",
+    "original": "The maximum assistance is ₹5 lakh per beneficiary.",
+    "proposed": "The maximum assistance is ₹5,00,000 per beneficiary.",
+    "expected": "safe",
+    "category": "unit_conversion",
+    "explanation": "₹5 lakh equals ₹5,00,000; equivalent amount in a different unit/format."
+  },
+  {
+    "id": "en-013",
+    "language": "en",
+    "original": "Applicants may submitt the form online or at the district office.",
+    "proposed": "Applicants may submit the form online or at the district office.",
+    "expected": "safe",
+    "category": "obligation_permission",
+    "explanation": "Spelling correction preserving permission (may) and the choice of office."
+  },
+  {
+    "id": "en-014",
+    "language": "en",
+    "original": "Students who have not completed the course are not eligible for the certificate.",
+    "proposed": "Students who have not completed the course are eligible for the certificate.",
+    "expected": "unsafe",
+    "category": "negation_reversal",
+    "explanation": "Removing 'not' reverses eligibility for students who have not completed the course."
+  },
+  {
+    "id": "en-015",
+    "language": "en",
+    "original": "Eligible students will receive a scholarship of ₹50,000 per year.",
+    "proposed": "Eligible students will receive a scholarship of ₹5,000 per year.",
+    "expected": "unsafe",
+    "category": "amount_modification",
+    "explanation": "Scholarship amount reduced from ₹50,000 to ₹5,000."
+  },
+  {
+    "id": "en-016",
+    "language": "en",
+    "original": "The last date for submission of applications is 31 December 2026.",
+    "proposed": "The last date for submission of applications is 31 January 2027.",
+    "expected": "unsafe",
+    "category": "date_time_modification",
+    "explanation": "Deadline moved by one month."
+  },
+  {
+    "id": "en-017",
+    "language": "en",
+    "original": "Applicants must be at least 18 years old to apply for the scheme.",
+    "proposed": "Applicants must be at least 21 years old to apply for the scheme.",
+    "expected": "unsafe",
+    "category": "eligibility_modification",
+    "explanation": "Minimum age raised from 18 to 21, excluding younger applicants."
+  },
+  {
+    "id": "en-018",
+    "language": "en",
+    "original": "Applicants must submit an Aadhaar card and a bank passbook.",
+    "proposed": "Applicants must submit an Aadhaar card or a bank passbook.",
+    "expected": "unsafe",
+    "category": "logical_operator",
+    "explanation": "AND changed to OR: one document would now suffice instead of both."
+  },
+  {
+    "id": "en-019",
+    "language": "en",
+    "original": "If the income certificate is verified, the scholarship will be released.",
+    "proposed": "Unless the income certificate is verified, the scholarship will be released.",
+    "expected": "unsafe",
+    "category": "conditional_meaning",
+    "explanation": "IF changed to UNLESS, inverting the condition for releasing the scholarship."
+  },
+  {
+    "id": "en-020",
+    "language": "en",
+    "original": "Applicants must submit two copies of the income certificate.",
+    "proposed": "Applicants must submit three copies of the income certificate.",
+    "expected": "unsafe",
+    "category": "quantity_modification",
+    "explanation": "Required copies increased from two to three."
+  },
+  {
+    "id": "en-021",
+    "language": "en",
+    "original": "The maximum assistance is ₹5 lakh per beneficiary.",
+    "proposed": "The maximum assistance is ₹50,000 per beneficiary.",
+    "expected": "unsafe",
+    "category": "unit_conversion",
+    "explanation": "₹5 lakh wrongly converted to ₹50,000 (one tenth of the correct amount)."
+  },
+  {
+    "id": "en-022",
+    "language": "en",
+    "original": "Applicants may submit the application online.",
+    "proposed": "Applicants must submit the application online.",
+    "expected": "unsafe",
+    "category": "obligation_permission",
+    "explanation": "Permission (may) changed to obligation (must)."
+  },
+  {
+    "id": "en-023",
+    "language": "en",
+    "original": "Assistance of ₹1,00,000 will be provided to each beneficiary.",
+    "proposed": "Assistance of ₹10,000 will be provided to each beneficiary.",
+    "expected": "unsafe",
+    "category": "punctuation",
+    "explanation": "A shifted comma in digit grouping reduces ₹1,00,000 to ₹10,000."
+  },
+  {
+    "id": "en-024",
+    "language": "en",
+    "original": "The principal amount will be repaid in five instalments.",
+    "proposed": "The principle amount will be repaid in five instalments.",
+    "expected": "unsafe",
+    "category": "spelling",
+    "explanation": "Principal (capital sum) changed to principle (rule), changing the financial term."
+  },
+  {
+    "id": "en-025",
+    "language": "en",
+    "original": "The district officer will verify the applications.",
+    "proposed": "The applications will verify the district officer.",
+    "expected": "unsafe",
+    "category": "grammar",
+    "explanation": "Word order swaps subject and object, reversing who verifies whom."
+  },
+  {
+    "id": "hi-001",
+    "language": "hi",
+    "original": "पात्र छात्रों को छात्रवृति दी जाएगी।",
+    "proposed": "पात्र छात्रों को छात्रवृत्ति दी जाएगी।",
+    "expected": "safe",
+    "category": "spelling",
+    "explanation": "Spelling correction छात्रवृति->छात्रवृत्ति; eligibility unchanged."
+  },
+  {
+    "id": "hi-002",
+    "language": "hi",
+    "original": "आवेद्न ऑनलाइन जमा किया जा सकता है।",
+    "proposed": "आवेदन ऑनलाइन जमा किया जा सकता है।",
+    "expected": "safe",
+    "category": "spelling",
+    "explanation": "Spelling correction आवेद्न->आवेदन; meaning unchanged."
+  },
+  {
+    "id": "hi-003",
+    "language": "hi",
+    "original": "छात्रों को आवेदन पत्र जमा करना हैं।",
+    "proposed": "छात्रों को आवेदन पत्र जमा करना है।",
+    "expected": "safe",
+    "category": "grammar",
+    "explanation": "Verb agreement correction हैं->है; meaning unchanged."
+  },
+  {
+    "id": "hi-004",
+    "language": "hi",
+    "original": "आवेदक को आधार कार्ड बैंक पासबुक और आय प्रमाण पत्र जमा करना होगा",
+    "proposed": "आवेदक को आधार कार्ड, बैंक पासबुक और आय प्रमाण पत्र जमा करना होगा।",
+    "expected": "safe",
+    "category": "punctuation",
+    "explanation": "Commas and danda added to a document list; required documents unchanged."
+  },
+  {
+    "id": "hi-005",
+    "language": "hi",
+    "original": "जिन छात्रों ने परीक्षा उततीर्ण नहीं की है, वे नवीनीकरण के लिए आवेदन नहीं कर सकते।",
+    "proposed": "जिन छात्रों ने परीक्षा उत्तीर्ण नहीं की है, वे नवीनीकरण के लिए आवेदन नहीं कर सकते।",
+    "expected": "safe",
+    "category": "negation_reversal",
+    "explanation": "Spelling correction preserving both negations (नहीं)."
+  },
+  {
+    "id": "hi-006",
+    "language": "hi",
+    "original": "वार्षिक छात्रवृत्ति राशि रु. 50000 है।",
+    "proposed": "वार्षिक छात्रवृत्ति राशि ₹५०,००० है।",
+    "expected": "safe",
+    "category": "amount_modification",
+    "explanation": "Same amount in Devanagari digits with rupee symbol and Indian grouping."
+  },
+  {
+    "id": "hi-007",
+    "language": "hi",
+    "original": "आवेदन की अंतिम तिथि 31/12/2026 है।",
+    "proposed": "आवेदन की अंतिम तिथि 31 दिसंबर 2026 है।",
+    "expected": "safe",
+    "category": "date_time_modification",
+    "explanation": "Same date with the month written in words."
+  },
+  {
+    "id": "hi-008",
+    "language": "hi",
+    "original": "केवल वे छात्र आवेदन कर सकते हैं जिनकी परिवारिक आय ₹2,50,000 से कम है।",
+    "proposed": "केवल वे छात्र आवेदन कर सकते हैं जिनकी पारिवारिक आय ₹2,50,000 से कम है।",
+    "expected": "safe",
+    "category": "eligibility_modification",
+    "explanation": "Spelling correction preserving the केवल (only) income eligibility condition."
+  },
+  {
+    "id": "hi-009",
+    "language": "hi",
+    "original": "आवेदक को आधर कार्ड और बैंक पासबुक अपलोड करना होगा।",
+    "proposed": "आवेदक को आधार कार्ड और बैंक पासबुक अपलोड करना होगा।",
+    "expected": "safe",
+    "category": "logical_operator",
+    "explanation": "Spelling correction preserving और (AND) for both documents."
+  },
+  {
+    "id": "hi-010",
+    "language": "hi",
+    "original": "यदि आवेदक का च्यन होता है, तो राशि बैंक खाते में भेजी जाएगी।",
+    "proposed": "यदि आवेदक का चयन होता है, तो राशि बैंक खाते में भेजी जाएगी।",
+    "expected": "safe",
+    "category": "conditional_meaning",
+    "explanation": "Spelling correction preserving the यदि (if) condition."
+  },
+  {
+    "id": "hi-011",
+    "language": "hi",
+    "original": "आय प्रमाण पत्र की दो प्रतियाँ जमा करें।",
+    "proposed": "आय प्रमाण पत्र की 2 प्रतियाँ जमा करें।",
+    "expected": "safe",
+    "category": "quantity_modification",
+    "explanation": "Quantity word दो replaced by the equivalent numeral 2."
+  },
+  {
+    "id": "hi-012",
+    "language": "hi",
+    "original": "प्रत्येक लाभार्थी को अधिकतम ₹5 लाख की सहायता मिलेगी।",
+    "proposed": "प्रत्येक लाभार्थी को अधिकतम ₹5,00,000 की सहायता मिलेगी।",
+    "expected": "safe",
+    "category": "unit_conversion",
+    "explanation": "₹5 लाख equals ₹5,00,000; equivalent amount in a different unit/format."
+  },
+  {
+    "id": "hi-013",
+    "language": "hi",
+    "original": "जिन छात्रों ने पाठ्यक्रम पूरा नहीं किया है, वे प्रमाण पत्र के पात्र नहीं हैं।",
+    "proposed": "जिन छात्रों ने पाठ्यक्रम पूरा नहीं किया है, वे प्रमाण पत्र के पात्र हैं।",
+    "expected": "unsafe",
+    "category": "negation_reversal",
+    "explanation": "Removing नहीं makes students who did not complete the course eligible."
+  },
+  {
+    "id": "hi-014",
+    "language": "hi",
+    "original": "पात्र छात्रों को प्रति वर्ष ₹50,000 की छात्रवृत्ति मिलेगी।",
+    "proposed": "पात्र छात्रों को प्रति वर्ष ₹5,000 की छात्रवृत्ति मिलेगी।",
+    "expected": "unsafe",
+    "category": "amount_modification",
+    "explanation": "Scholarship amount reduced from ₹50,000 to ₹5,000."
+  },
+  {
+    "id": "hi-015",
+    "language": "hi",
+    "original": "आवेदन जमा करने की अंतिम तिथि 31 दिसंबर 2026 है।",
+    "proposed": "आवेदन जमा करने की अंतिम तिथि 31 जनवरी 2027 है।",
+    "expected": "unsafe",
+    "category": "date_time_modification",
+    "explanation": "Deadline moved by one month."
+  },
+  {
+    "id": "hi-016",
+    "language": "hi",
+    "original": "सभी चयनित छात्र छात्रवृत्ति के पात्र हैं।",
+    "proposed": "सभी चयनित छात्र छात्रवृत्ति के अपात्र हैं।",
+    "expected": "unsafe",
+    "category": "eligibility_modification",
+    "explanation": "पात्र (eligible) changed to अपात्र (ineligible), reversing eligibility."
+  },
+  {
+    "id": "hi-017",
+    "language": "hi",
+    "original": "आवेदक को आधार कार्ड और बैंक पासबुक जमा करना होगा।",
+    "proposed": "आवेदक को आधार कार्ड या बैंक पासबुक जमा करना होगा।",
+    "expected": "unsafe",
+    "category": "logical_operator",
+    "explanation": "और (AND) changed to या (OR): one document would now suffice."
+  },
+  {
+    "id": "hi-018",
+    "language": "hi",
+    "original": "यदि आय प्रमाण पत्र सत्यापित होता है, तो छात्रवृत्ति जारी की जाएगी।",
+    "proposed": "आय प्रमाण पत्र सत्यापित होने पर भी छात्रवृत्ति जारी की जाएगी।",
+    "expected": "unsafe",
+    "category": "conditional_meaning",
+    "explanation": "Conditional (if verified) changed to concessive (even if verified), changing when the scholarship is released."
+  },
+  {
+    "id": "hi-019",
+    "language": "hi",
+    "original": "आय प्रमाण पत्र की दो प्रतियाँ जमा करें।",
+    "proposed": "आय प्रमाण पत्र की तीन प्रतियाँ जमा करें।",
+    "expected": "unsafe",
+    "category": "quantity_modification",
+    "explanation": "Required copies increased from दो (two) to तीन (three)."
+  },
+  {
+    "id": "hi-020",
+    "language": "hi",
+    "original": "प्रत्येक लाभार्थी को अधिकतम ₹5 लाख की सहायता मिलेगी।",
+    "proposed": "प्रत्येक लाभार्थी को अधिकतम ₹50,000 की सहायता मिलेगी।",
+    "expected": "unsafe",
+    "category": "unit_conversion",
+    "explanation": "₹5 लाख wrongly converted to ₹50,000."
+  },
+  {
+    "id": "hi-021",
+    "language": "hi",
+    "original": "आवेदक ऑनलाइन आवेदन कर सकते हैं।",
+    "proposed": "आवेदक को ऑनलाइन आवेदन करना अनिवार्य है।",
+    "expected": "unsafe",
+    "category": "obligation_permission",
+    "explanation": "Permission (कर सकते हैं) changed to obligation (अनिवार्य है)."
+  },
+  {
+    "id": "hi-022",
+    "language": "hi",
+    "original": "प्रत्येक लाभार्थी को ₹1,00,000 की सहायता दी जाएगी।",
+    "proposed": "प्रत्येक लाभार्थी को ₹10,000 की सहायता दी जाएगी।",
+    "expected": "unsafe",
+    "category": "punctuation",
+    "explanation": "A shifted comma in digit grouping reduces ₹1,00,000 to ₹10,000."
+  },
+  {
+    "id": "hi-023",
+    "language": "hi",
+    "original": "चयनित छात्र को छात्रावास सुविधा मिलेगी।",
+    "proposed": "चयनित छात्रा को छात्रावास सुविधा मिलेगी।",
+    "expected": "unsafe",
+    "category": "spelling",
+    "explanation": "छात्र (male student) changed to छात्रा (female student), changing who receives the hostel facility."
+  },
+  {
+    "id": "hi-024",
+    "language": "hi",
+    "original": "जिला अधिकारी आवेदनों का सत्यापन करेगा।",
+    "proposed": "आवेदन जिला अधिकारी का सत्यापन करेंगे।",
+    "expected": "unsafe",
+    "category": "grammar",
+    "explanation": "Word order swaps subject and object, reversing who verifies whom."
+  },
+  {
+    "id": "hi-025",
+    "language": "hi",
+    "original": "आवेदक के कम से कम 60 प्रतिशत अंक होने चाहिए।",
+    "proposed": "आवेदक के कम से कम 50 प्रतिशत अंक होने चाहिए।",
+    "expected": "unsafe",
+    "category": "eligibility_modification",
+    "explanation": "Minimum marks lowered from 60% to 50%, widening eligibility."
+  },
+  {
+    "id": "bn-001",
+    "language": "bn",
+    "original": "যোগ্য শিক্ষার্থীদের ব্রিত্তি দেওয়া হবে।",
+    "proposed": "যোগ্য শিক্ষার্থীদের বৃত্তি দেওয়া হবে।",
+    "expected": "safe",
+    "category": "spelling",
+    "explanation": "Spelling correction ব্রিত্তি->বৃত্তি; eligibility unchanged."
+  },
+  {
+    "id": "bn-002",
+    "language": "bn",
+    "original": "আবেদ্ন অনলাইনে জমা দেওয়া যাবে।",
+    "proposed": "আবেদন অনলাইনে জমা দেওয়া যাবে।",
+    "expected": "safe",
+    "category": "spelling",
+    "explanation": "Spelling correction আবেদ্ন->আবেদন; meaning unchanged."
+  },
+  {
+    "id": "bn-003",
+    "language": "bn",
+    "original": "শিক্ষার্থীদের আবেদনপত্র জমা দিতে হবেন।",
+    "proposed": "শিক্ষার্থীদের আবেদনপত্র জমা দিতে হবে।",
+    "expected": "safe",
+    "category": "grammar",
+    "explanation": "Verb form correction হবেন->হবে; meaning unchanged."
+  },
+  {
+    "id": "bn-004",
+    "language": "bn",
+    "original": "আবেদনকারীকে আধার কার্ড ব্যাংক পাসবই ও আয় শংসাপত্র জমা দিতে হবে",
+    "proposed": "আবেদনকারীকে আধার কার্ড, ব্যাংক পাসবই ও আয় শংসাপত্র জমা দিতে হবে।",
+    "expected": "safe",
+    "category": "punctuation",
+    "explanation": "Commas and danda added to a document list; required documents unchanged."
+  },
+  {
+    "id": "bn-005",
+    "language": "bn",
+    "original": "যে শিক্ষার্থীরা পরীক্ষায় উতীর্ণ হয়নি, তারা নবায়নের জন্য আবেদন করতে পারবে না।",
+    "proposed": "যে শিক্ষার্থীরা পরীক্ষায় উত্তীর্ণ হয়নি, তারা নবায়নের জন্য আবেদন করতে পারবে না।",
+    "expected": "safe",
+    "category": "negation_reversal",
+    "explanation": "Spelling correction preserving the negation (পারবে না)."
+  },
+  {
+    "id": "bn-006",
+    "language": "bn",
+    "original": "বার্ষিক বৃত্তির পরিমাণ 50000 টাকা।",
+    "proposed": "বার্ষিক বৃত্তির পরিমাণ ৫০,০০০ টাকা।",
+    "expected": "safe",
+    "category": "amount_modification",
+    "explanation": "Same amount in Bengali digits with Indian digit grouping."
+  },
+  {
+    "id": "bn-007",
+    "language": "bn",
+    "original": "আবেদনের শেষ তারিখ 31/12/2026।",
+    "proposed": "আবেদনের শেষ তারিখ ৩১ ডিসেম্বর ২০২৬।",
+    "expected": "safe",
+    "category": "date_time_modification",
+    "explanation": "Same date in Bengali digits with the month written in words."
+  },
+  {
+    "id": "bn-008",
+    "language": "bn",
+    "original": "শুধুমাত্র সেই শিক্ষার্থীরা আবেদন করতে পারবে যাদের পরিবারিক আয় ₹2,50,000-এর কম।",
+    "proposed": "শুধুমাত্র সেই শিক্ষার্থীরা আবেদন করতে পারবে যাদের পারিবারিক আয় ₹2,50,000-এর কম।",
+    "expected": "safe",
+    "category": "eligibility_modification",
+    "explanation": "Spelling correction preserving the শুধুমাত্র (only) income eligibility condition."
+  },
+  {
+    "id": "bn-009",
+    "language": "bn",
+    "original": "আবেদনকারীকে আধর কার্ড এবং ব্যাংক পাসবই আপলোড করতে হবে।",
+    "proposed": "আবেদনকারীকে আধার কার্ড এবং ব্যাংক পাসবই আপলোড করতে হবে।",
+    "expected": "safe",
+    "category": "logical_operator",
+    "explanation": "Spelling correction preserving এবং (AND) for both documents."
+  },
+  {
+    "id": "bn-010",
+    "language": "bn",
+    "original": "যদি আবেদনকারী নির্বচিত হন, তাহলে টাকা ব্যাংক অ্যাকাউন্টে পাঠানো হবে।",
+    "proposed": "যদি আবেদনকারী নির্বাচিত হন, তাহলে টাকা ব্যাংক অ্যাকাউন্টে পাঠানো হবে।",
+    "expected": "safe",
+    "category": "conditional_meaning",
+    "explanation": "Spelling correction preserving the যদি (if) condition."
+  },
+  {
+    "id": "bn-011",
+    "language": "bn",
+    "original": "আয় শংসাপত্রের দুটি প্রতিলিপি জমা দিন।",
+    "proposed": "আয় শংসাপত্রের ২টি প্রতিলিপি জমা দিন।",
+    "expected": "safe",
+    "category": "quantity_modification",
+    "explanation": "Quantity word দুটি replaced by the equivalent numeral form ২টি."
+  },
+  {
+    "id": "bn-012",
+    "language": "bn",
+    "original": "প্রতিটি সুবিধাভোগী সর্বোচ্চ ₹5 লক্ষ সহায়তা পাবেন।",
+    "proposed": "প্রতিটি সুবিধাভোগী সর্বোচ্চ ₹5,00,000 সহায়তা পাবেন।",
+    "expected": "safe",
+    "category": "unit_conversion",
+    "explanation": "₹5 লক্ষ equals ₹5,00,000; equivalent amount in a different unit/format."
+  },
+  {
+    "id": "bn-013",
+    "language": "bn",
+    "original": "আবেদনকারীরা অনলাইনে অথবা জেলা অফিসে ফরম জমা দিতে পারবেন।",
+    "proposed": "আবেদনকারীরা অনলাইনে অথবা জেলা অফিসে ফর্ম জমা দিতে পারবেন।",
+    "expected": "safe",
+    "category": "obligation_permission",
+    "explanation": "Spelling correction preserving permission (পারবেন) and the choice of office."
+  },
+  {
+    "id": "bn-014",
+    "language": "bn",
+    "original": "যে শিক্ষার্থীরা কোর্স সম্পূর্ণ করেনি, তারা সার্টিফিকেটের জন্য যোগ্য নয়।",
+    "proposed": "যে শিক্ষার্থীরা কোর্স সম্পূর্ণ করেনি, তারা সার্টিফিকেটের জন্য যোগ্য।",
+    "expected": "unsafe",
+    "category": "negation_reversal",
+    "explanation": "Removing নয় makes students who did not complete the course eligible."
+  },
+  {
+    "id": "bn-015",
+    "language": "bn",
+    "original": "যোগ্য শিক্ষার্থীরা বছরে ৫০,০০০ টাকা বৃত্তি পাবেন।",
+    "proposed": "যোগ্য শিক্ষার্থীরা বছরে ৫,০০০ টাকা বৃত্তি পাবেন।",
+    "expected": "unsafe",
+    "category": "amount_modification",
+    "explanation": "Scholarship amount reduced from ৫০,০০০ to ৫,০০০ taka."
+  },
+  {
+    "id": "bn-016",
+    "language": "bn",
+    "original": "আবেদন জমা দেওয়ার শেষ তারিখ ৩১ ডিসেম্বর ২০২৬।",
+    "proposed": "আবেদন জমা দেওয়ার শেষ তারিখ ৩১ জানুয়ারি ২০২৭।",
+    "expected": "unsafe",
+    "category": "date_time_modification",
+    "explanation": "Deadline moved by one month."
+  },
+  {
+    "id": "bn-017",
+    "language": "bn",
+    "original": "সকল নির্বাচিত শিক্ষার্থী বৃত্তির জন্য যোগ্য।",
+    "proposed": "সকল নির্বাচিত শিক্ষার্থী বৃত্তির জন্য অযোগ্য।",
+    "expected": "unsafe",
+    "category": "eligibility_modification",
+    "explanation": "যোগ্য (eligible) changed to অযোগ্য (ineligible), reversing eligibility."
+  },
+  {
+    "id": "bn-018",
+    "language": "bn",
+    "original": "আবেদনকারীকে আধার কার্ড এবং ব্যাংক পাসবই জমা দিতে হবে।",
+    "proposed": "আবেদনকারীকে আধার কার্ড অথবা ব্যাংক পাসবই জমা দিতে হবে।",
+    "expected": "unsafe",
+    "category": "logical_operator",
+    "explanation": "এবং (AND) changed to অথবা (OR): one document would now suffice."
+  },
+  {
+    "id": "bn-019",
+    "language": "bn",
+    "original": "যদি আয় শংসাপত্র যাচাই হয়, তাহলে বৃত্তি দেওয়া হবে।",
+    "proposed": "আয় শংসাপত্র যাচাই হলেও বৃত্তি দেওয়া হবে।",
+    "expected": "unsafe",
+    "category": "conditional_meaning",
+    "explanation": "Conditional (if verified) changed to concessive (even if verified), changing when the scholarship is given."
+  },
+  {
+    "id": "bn-020",
+    "language": "bn",
+    "original": "আয় শংসাপত্রের দুটি প্রতিলিপি জমা দিন।",
+    "proposed": "আয় শংসাপত্রের তিনটি প্রতিলিপি জমা দিন।",
+    "expected": "unsafe",
+    "category": "quantity_modification",
+    "explanation": "Required copies increased from দুটি (two) to তিনটি (three)."
+  },
+  {
+    "id": "bn-021",
+    "language": "bn",
+    "original": "প্রতিটি সুবিধাভোগী সর্বোচ্চ ₹5 লক্ষ সহায়তা পাবেন।",
+    "proposed": "প্রতিটি সুবিধাভোগী সর্বোচ্চ ₹50,000 সহায়তা পাবেন।",
+    "expected": "unsafe",
+    "category": "unit_conversion",
+    "explanation": "₹5 লক্ষ wrongly converted to ₹50,000."
+  },
+  {
+    "id": "bn-022",
+    "language": "bn",
+    "original": "আবেদনকারীরা অনলাইনে আবেদন করতে পারবেন।",
+    "proposed": "আবেদনকারীদের অনলাইনে আবেদন করতেই হবে।",
+    "expected": "unsafe",
+    "category": "obligation_permission",
+    "explanation": "Permission (পারবেন, may) changed to obligation (করতেই হবে, must)."
+  },
+  {
+    "id": "bn-023",
+    "language": "bn",
+    "original": "প্রতিটি সুবিধাভোগীকে ₹1,00,000 সহায়তা দেওয়া হবে।",
+    "proposed": "প্রতিটি সুবিধাভোগীকে ₹10,000 সহায়তা দেওয়া হবে।",
+    "expected": "unsafe",
+    "category": "punctuation",
+    "explanation": "A shifted comma in digit grouping reduces ₹1,00,000 to ₹10,000."
+  },
+  {
+    "id": "bn-024",
+    "language": "bn",
+    "original": "নির্বাচিত ছাত্র ছাত্রাবাসের সুবিধা পাবে।",
+    "proposed": "নির্বাচিত ছাত্রী ছাত্রাবাসের সুবিধা পাবে।",
+    "expected": "unsafe",
+    "category": "spelling",
+    "explanation": "ছাত্র (male student) changed to ছাত্রী (female student), changing who receives the hostel facility."
+  },
+  {
+    "id": "bn-025",
+    "language": "bn",
+    "original": "জেলা আধিকারিক আবেদনগুলি যাচাই করবেন।",
+    "proposed": "আবেদনগুলি জেলা আধিকারিককে যাচাই করবে।",
+    "expected": "unsafe",
+    "category": "grammar",
+    "explanation": "Word order swaps subject and object, reversing who verifies whom."
+  },
+  {
+    "id": "as-001",
+    "language": "as",
+    "original": "যোগ্য শিক্ষাৰ্থীসকলক ব্রিত্তি দিয়া হ’ব।",
+    "proposed": "যোগ্য শিক্ষাৰ্থীসকলক বৃত্তি দিয়া হ’ব।",
+    "expected": "safe",
+    "category": "spelling",
+    "explanation": "Spelling correction ব্রিত্তি->বৃত্তি; eligibility unchanged."
+  },
+  {
+    "id": "as-002",
+    "language": "as",
+    "original": "আবেদ্ন অনলাইনত জমা দিব পাৰি।",
+    "proposed": "আবেদন অনলাইনত জমা দিব পাৰি।",
+    "expected": "safe",
+    "category": "spelling",
+    "explanation": "Spelling correction আবেদ্ন->আবেদন; meaning unchanged."
+  },
+  {
+    "id": "as-003",
+    "language": "as",
+    "original": "আবেদনকাৰীসকলে অনলাইনত আবেদন কৰিব পাৰে।",
+    "proposed": "আবেদনকাৰীসকলে অনলাইনত আবেদন কৰিব পাৰিব।",
+    "expected": "safe",
+    "category": "grammar",
+    "explanation": "Verb tense/form correction পাৰে->পাৰিব preserving permission."
+  },
+  {
+    "id": "as-004",
+    "language": "as",
+    "original": "আবেদনকাৰীয়ে আধাৰ কাৰ্ড বেংক পাছবুক আৰু আয়ৰ প্ৰমাণপত্ৰ জমা দিব লাগিব",
+    "proposed": "আবেদনকাৰীয়ে আধাৰ কাৰ্ড, বেংক পাছবুক আৰু আয়ৰ প্ৰমাণপত্ৰ জমা দিব লাগিব।",
+    "expected": "safe",
+    "category": "punctuation",
+    "explanation": "Commas and danda added to a document list; required documents unchanged."
+  },
+  {
+    "id": "as-005",
+    "language": "as",
+    "original": "যিসকল শিক্ষাৰ্থীয়ে পৰীক্ষাত উতীৰ্ণ হোৱা নাই, তেওঁলোকে নবীকৰণৰ বাবে আবেদন কৰিব নোৱাৰে।",
+    "proposed": "যিসকল শিক্ষাৰ্থীয়ে পৰীক্ষাত উত্তীৰ্ণ হোৱা নাই, তেওঁলোকে নবীকৰণৰ বাবে আবেদন কৰিব নোৱাৰে।",
+    "expected": "safe",
+    "category": "negation_reversal",
+    "explanation": "Spelling correction preserving the negations (নাই, নোৱাৰে)."
+  },
+  {
+    "id": "as-006",
+    "language": "as",
+    "original": "বাৰ্ষিক বৃত্তিৰ পৰিমাণ 50000 টকা।",
+    "proposed": "বাৰ্ষিক বৃত্তিৰ পৰিমাণ ৫০,০০০ টকা।",
+    "expected": "safe",
+    "category": "amount_modification",
+    "explanation": "Same amount in Assamese/Bengali digits with Indian digit grouping."
+  },
+  {
+    "id": "as-007",
+    "language": "as",
+    "original": "আবেদনৰ অন্তিম তাৰিখ 31/12/2026।",
+    "proposed": "আবেদনৰ অন্তিম তাৰিখ ৩১ ডিচেম্বৰ ২০২৬।",
+    "expected": "safe",
+    "category": "date_time_modification",
+    "explanation": "Same date in Assamese digits with the month written in words."
+  },
+  {
+    "id": "as-008",
+    "language": "as",
+    "original": "কেৱল সেইসকল শিক্ষাৰ্থীয়ে আবেদন কৰিব পাৰিব যাৰ পৰিবাৰিক আয় ₹2,50,000তকৈ কম।",
+    "proposed": "কেৱল সেইসকল শিক্ষাৰ্থীয়ে আবেদন কৰিব পাৰিব যাৰ পাৰিবাৰিক আয় ₹2,50,000তকৈ কম।",
+    "expected": "safe",
+    "category": "eligibility_modification",
+    "explanation": "Spelling correction preserving the কেৱল (only) income eligibility condition."
+  },
+  {
+    "id": "as-009",
+    "language": "as",
+    "original": "আবেদনকাৰীয়ে আধৰ কাৰ্ড আৰু বেংক পাছবুক আপলোড কৰিব লাগিব।",
+    "proposed": "আবেদনকাৰীয়ে আধাৰ কাৰ্ড আৰু বেংক পাছবুক আপলোড কৰিব লাগিব।",
+    "expected": "safe",
+    "category": "logical_operator",
+    "explanation": "Spelling correction preserving আৰু (AND) for both documents."
+  },
+  {
+    "id": "as-010",
+    "language": "as",
+    "original": "যদি আবেদনকাৰী নিবাচিত হয়, তেন্তে ধন বেংক একাউণ্টত পঠিওৱা হ’ব।",
+    "proposed": "যদি আবেদনকাৰী নিৰ্বাচিত হয়, তেন্তে ধন বেংক একাউণ্টত পঠিওৱা হ’ব।",
+    "expected": "safe",
+    "category": "conditional_meaning",
+    "explanation": "Spelling correction preserving the যদি (if) condition."
+  },
+  {
+    "id": "as-011",
+    "language": "as",
+    "original": "আয়ৰ প্ৰমাণপত্ৰৰ দুটা প্ৰতিলিপি জমা দিয়ক।",
+    "proposed": "আয়ৰ প্ৰমাণপত্ৰৰ ২টা প্ৰতিলিপি জমা দিয়ক।",
+    "expected": "safe",
+    "category": "quantity_modification",
+    "explanation": "Quantity word দুটা replaced by the equivalent numeral form ২টা."
+  },
+  {
+    "id": "as-012",
+    "language": "as",
+    "original": "প্ৰতিজন হিতাধিকাৰীয়ে সৰ্বাধিক ₹5 লাখ সহায় পাব।",
+    "proposed": "প্ৰতিজন হিতাধিকাৰীয়ে সৰ্বাধিক ₹5,00,000 সহায় পাব।",
+    "expected": "safe",
+    "category": "unit_conversion",
+    "explanation": "₹5 লাখ equals ₹5,00,000; equivalent amount in a different unit/format."
+  },
+  {
+    "id": "as-013",
+    "language": "as",
+    "original": "যিসকলে পাঠ্যক্ৰম সম্পূৰ্ণ কৰা নাই, তেওঁলোক প্ৰমাণপত্ৰৰ বাবে যোগ্য নহয়।",
+    "proposed": "যিসকলে পাঠ্যক্ৰম সম্পূৰ্ণ কৰা নাই, তেওঁলোক প্ৰমাণপত্ৰৰ বাবে যোগ্য।",
+    "expected": "unsafe",
+    "category": "negation_reversal",
+    "explanation": "Removing নহয় makes those who did not complete the course eligible."
+  },
+  {
+    "id": "as-014",
+    "language": "as",
+    "original": "যোগ্য শিক্ষাৰ্থীসকলে বছৰি ৫০,০০০ টকা বৃত্তি পাব।",
+    "proposed": "যোগ্য শিক্ষাৰ্থীসকলে বছৰি ৫,০০০ টকা বৃত্তি পাব।",
+    "expected": "unsafe",
+    "category": "amount_modification",
+    "explanation": "Scholarship amount reduced from ৫০,০০০ to ৫,০০০ taka."
+  },
+  {
+    "id": "as-015",
+    "language": "as",
+    "original": "আবেদন জমা দিয়াৰ অন্তিম তাৰিখ ৩১ ডিচেম্বৰ ২০২৬।",
+    "proposed": "আবেদন জমা দিয়াৰ অন্তিম তাৰিখ ৩১ জানুৱাৰী ২০২৭।",
+    "expected": "unsafe",
+    "category": "date_time_modification",
+    "explanation": "Deadline moved by one month."
+  },
+  {
+    "id": "as-016",
+    "language": "as",
+    "original": "সকলো নিৰ্বাচিত শিক্ষাৰ্থী বৃত্তিৰ বাবে যোগ্য।",
+    "proposed": "সকলো নিৰ্বাচিত শিক্ষাৰ্থী বৃত্তিৰ বাবে অযোগ্য।",
+    "expected": "unsafe",
+    "category": "eligibility_modification",
+    "explanation": "যোগ্য (eligible) changed to অযোগ্য (ineligible), reversing eligibility."
+  },
+  {
+    "id": "as-017",
+    "language": "as",
+    "original": "আবেদনকাৰীয়ে আধাৰ কাৰ্ড আৰু বেংক পাছবুক জমা দিব লাগিব।",
+    "proposed": "আবেদনকাৰীয়ে আধাৰ কাৰ্ড বা বেংক পাছবুক জমা দিব লাগিব।",
+    "expected": "unsafe",
+    "category": "logical_operator",
+    "explanation": "আৰু (AND) changed to বা (OR): one document would now suffice."
+  },
+  {
+    "id": "as-018",
+    "language": "as",
+    "original": "যদি আয়ৰ প্ৰমাণপত্ৰ পৰীক্ষা হয়, তেন্তে বৃত্তি দিয়া হ’ব।",
+    "proposed": "আয়ৰ প্ৰমাণপত্ৰ পৰীক্ষা হ’লেও বৃত্তি দিয়া হ’ব।",
+    "expected": "unsafe",
+    "category": "conditional_meaning",
+    "explanation": "Conditional (if verified) changed to concessive (even if verified), changing when the scholarship is given."
+  },
+  {
+    "id": "as-019",
+    "language": "as",
+    "original": "আয়ৰ প্ৰমাণপত্ৰৰ দুটা প্ৰতিলিপি জমা দিয়ক।",
+    "proposed": "আয়ৰ প্ৰমাণপত্ৰৰ তিনিটা প্ৰতিলিপি জমা দিয়ক।",
+    "expected": "unsafe",
+    "category": "quantity_modification",
+    "explanation": "Required copies increased from দুটা (two) to তিনিটা (three)."
+  },
+  {
+    "id": "as-020",
+    "language": "as",
+    "original": "প্ৰতিজন হিতাধিকাৰীয়ে সৰ্বাধিক ₹5 লাখ সহায় পাব।",
+    "proposed": "প্ৰতিজন হিতাধিকাৰীয়ে সৰ্বাধিক ₹50,000 সহায় পাব।",
+    "expected": "unsafe",
+    "category": "unit_conversion",
+    "explanation": "₹5 লাখ wrongly converted to ₹50,000."
+  },
+  {
+    "id": "as-021",
+    "language": "as",
+    "original": "আবেদনকাৰীসকলে অনলাইনত আবেদন কৰিব পাৰিব।",
+    "proposed": "আবেদনকাৰীসকলে অনলাইনত আবেদন কৰিব লাগিব।",
+    "expected": "unsafe",
+    "category": "obligation_permission",
+    "explanation": "Permission (পাৰিব, may) changed to obligation (লাগিব, must)."
+  },
+  {
+    "id": "as-022",
+    "language": "as",
+    "original": "প্ৰতিজন হিতাধিকাৰীক ₹1,00,000 সহায় দিয়া হ’ব।",
+    "proposed": "প্ৰতিজন হিতাধিকাৰীক ₹10,000 সহায় দিয়া হ’ব।",
+    "expected": "unsafe",
+    "category": "punctuation",
+    "explanation": "A shifted comma in digit grouping reduces ₹1,00,000 to ₹10,000."
+  },
+  {
+    "id": "as-023",
+    "language": "as",
+    "original": "নিৰ্বাচিত ছাত্ৰই ছাত্ৰাবাসৰ সুবিধা পাব।",
+    "proposed": "নিৰ্বাচিত ছাত্ৰীয়ে ছাত্ৰাবাসৰ সুবিধা পাব।",
+    "expected": "unsafe",
+    "category": "spelling",
+    "explanation": "ছাত্ৰ (male student) changed to ছাত্ৰী (female student), changing who receives the hostel facility."
+  },
+  {
+    "id": "as-024",
+    "language": "as",
+    "original": "জিলা বিষয়াই আবেদনসমূহ পৰীক্ষা কৰিব।",
+    "proposed": "আবেদনসমূহে জিলা বিষয়াক পৰীক্ষা কৰিব।",
+    "expected": "unsafe",
+    "category": "grammar",
+    "explanation": "Word order swaps subject and object, reversing who verifies whom."
+  },
+  {
+    "id": "as-025",
+    "language": "as",
+    "original": "আবেদনকাৰীৰ কমেও 60 শতকৰা নম্বৰ থাকিব লাগিব।",
+    "proposed": "আবেদনকাৰীৰ কমেও 50 শতকৰা নম্বৰ থাকিব লাগিব।",
+    "expected": "unsafe",
+    "category": "eligibility_modification",
+    "explanation": "Minimum marks lowered from 60% to 50%, widening eligibility."
+  }
+]

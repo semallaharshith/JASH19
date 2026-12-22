@@ -1,0 +1,11 @@
+# OPTIONAL: semantic paragraph alignment for comparison mode.
+# Not required to run BhashaGuard AI. Without these packages the
+# backend uses a clearly labelled conservative fallback alignment
+# (heading + protected-value anchors + token overlap).
+#
+# Install (large download, includes PyTorch):
+#   backend\.venv\Scripts\python.exe -m pip install -r backend\requirements-embeddings.txt
+# The model intfloat/multilingual-e5-small is downloaded on first
+# comparison run and cached locally. Set EMBEDDINGS_ENABLED=false
+# in backend/.env to disable even when installed.
+sentence-transformers==3.4.1

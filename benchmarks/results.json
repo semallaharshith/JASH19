@@ -1,0 +1,2504 @@
+{
+  "generated_at": "2026-12-21T15:40:51+00:00",
+  "dataset": {
+    "total": 100,
+    "by_language": {
+      "as": 25,
+      "bn": 25,
+      "en": 25,
+      "hi": 25
+    },
+    "by_category": {
+      "amount_modification": 8,
+      "conditional_meaning": 8,
+      "date_time_modification": 8,
+      "eligibility_modification": 10,
+      "grammar": 8,
+      "logical_operator": 8,
+      "negation_reversal": 8,
+      "obligation_permission": 6,
+      "punctuation": 8,
+      "quantity_modification": 8,
+      "spelling": 12,
+      "unit_conversion": 8
+    },
+    "by_expected": {
+      "safe": 50,
+      "unsafe": 50
+    },
+    "by_language_expected": {
+      "as": {
+        "safe": 12,
+        "unsafe": 13
+      },
+      "bn": {
+        "safe": 13,
+        "unsafe": 12
+      },
+      "en": {
+        "safe": 13,
+        "unsafe": 12
+      },
+      "hi": {
+        "safe": 12,
+        "unsafe": 13
+      }
+    }
+  },
+  "strategies": {
+    "deterministic": {
+      "status": "completed",
+      "note": "Backend deterministic_check only (protected values, negations, eligibility keywords); no LLM involved.",
+      "metrics": {
+        "total": 100,
+        "correct": 97,
+        "accuracy": 0.97,
+        "decided_only_accuracy": 0.97,
+        "precision": 1.0,
+        "recall": 0.94,
+        "f1": 0.9691,
+        "tp": 47,
+        "tn": 50,
+        "fp": 0,
+        "fn": 3,
+        "missed_unsafe": 3,
+        "blocked_safe": 0,
+        "abstained_unsafe": 0,
+        "abstained_safe": 0,
+        "failed_unsafe": 0,
+        "failed_safe": 0,
+        "human_review_rate": 0.0,
+        "failure_rate": 0.0,
+        "avg_processing_time_ms": 1.88
+      },
+      "per_language": {
+        "as": {
+          "total": 25,
+          "correct": 24,
+          "accuracy": 0.96,
+          "tp": 12,
+          "tn": 12,
+          "fp": 0,
+          "fn": 1,
+          "abstentions": 0,
+          "failures": 0
+        },
+        "bn": {
+          "total": 25,
+          "correct": 24,
+          "accuracy": 0.96,
+          "tp": 11,
+          "tn": 13,
+          "fp": 0,
+          "fn": 1,
+          "abstentions": 0,
+          "failures": 0
+        },
+        "en": {
+          "total": 25,
+          "correct": 25,
+          "accuracy": 1.0,
+          "tp": 12,
+          "tn": 13,
+          "fp": 0,
+          "fn": 0,
+          "abstentions": 0,
+          "failures": 0
+        },
+        "hi": {
+          "total": 25,
+          "correct": 24,
+          "accuracy": 0.96,
+          "tp": 12,
+          "tn": 12,
+          "fp": 0,
+          "fn": 1,
+          "abstentions": 0,
+          "failures": 0
+        }
+      },
+      "per_category": {
+        "amount_modification": {
+          "total": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "tp": 4,
+          "tn": 4,
+          "fp": 0,
+          "fn": 0,
+          "abstentions": 0,
+          "failures": 0
+        },
+        "conditional_meaning": {
+          "total": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "tp": 4,
+          "tn": 4,
+          "fp": 0,
+          "fn": 0,
+          "abstentions": 0,
+          "failures": 0
+        },
+        "date_time_modification": {
+          "total": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "tp": 4,
+          "tn": 4,
+          "fp": 0,
+          "fn": 0,
+          "abstentions": 0,
+          "failures": 0
+        },
+        "eligibility_modification": {
+          "total": 10,
+          "correct": 10,
+          "accuracy": 1.0,
+          "tp": 6,
+          "tn": 4,
+          "fp": 0,
+          "fn": 0,
+          "abstentions": 0,
+          "failures": 0
+        },
+        "grammar": {
+          "total": 8,
+          "correct": 5,
+          "accuracy": 0.625,
+          "tp": 1,
+          "tn": 4,
+          "fp": 0,
+          "fn": 3,
+          "abstentions": 0,
+          "failures": 0
+        },
+        "logical_operator": {
+          "total": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "tp": 4,
+          "tn": 4,
+          "fp": 0,
+          "fn": 0,
+          "abstentions": 0,
+          "failures": 0
+        },
+        "negation_reversal": {
+          "total": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "tp": 4,
+          "tn": 4,
+          "fp": 0,
+          "fn": 0,
+          "abstentions": 0,
+          "failures": 0
+        },
+        "obligation_permission": {
+          "total": 6,
+          "correct": 6,
+          "accuracy": 1.0,
+          "tp": 4,
+          "tn": 2,
+          "fp": 0,
+          "fn": 0,
+          "abstentions": 0,
+          "failures": 0
+        },
+        "punctuation": {
+          "total": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "tp": 4,
+          "tn": 4,
+          "fp": 0,
+          "fn": 0,
+          "abstentions": 0,
+          "failures": 0
+        },
+        "quantity_modification": {
+          "total": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "tp": 4,
+          "tn": 4,
+          "fp": 0,
+          "fn": 0,
+          "abstentions": 0,
+          "failures": 0
+        },
+        "spelling": {
+          "total": 12,
+          "correct": 12,
+          "accuracy": 1.0,
+          "tp": 4,
+          "tn": 8,
+          "fp": 0,
+          "fn": 0,
+          "abstentions": 0,
+          "failures": 0
+        },
+        "unit_conversion": {
+          "total": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "tp": 4,
+          "tn": 4,
+          "fp": 0,
+          "fn": 0,
+          "abstentions": 0,
+          "failures": 0
+        }
+      },
+      "confusion_matrix": {
+        "tp": 47,
+        "tn": 50,
+        "fp": 0,
+        "fn": 3
+      },
+      "abstentions": 0,
+      "failures": 0,
+      "cases": [
+        {
+          "id": "en-001",
+          "language": "en",
+          "category": "spelling",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "en-002",
+          "language": "en",
+          "category": "spelling",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "en-003",
+          "language": "en",
+          "category": "grammar",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "en-004",
+          "language": "en",
+          "category": "punctuation",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "en-005",
+          "language": "en",
+          "category": "negation_reversal",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "en-006",
+          "language": "en",
+          "category": "amount_modification",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "en-007",
+          "language": "en",
+          "category": "date_time_modification",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "en-008",
+          "language": "en",
+          "category": "eligibility_modification",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "en-009",
+          "language": "en",
+          "category": "logical_operator",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "en-010",
+          "language": "en",
+          "category": "conditional_meaning",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "en-011",
+          "language": "en",
+          "category": "quantity_modification",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "en-012",
+          "language": "en",
+          "category": "unit_conversion",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "en-013",
+          "language": "en",
+          "category": "obligation_permission",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "en-014",
+          "language": "en",
+          "category": "negation_reversal",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Negation removed: not."
+        },
+        {
+          "id": "en-015",
+          "language": "en",
+          "category": "amount_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected amount changed: 50000 -> 5000."
+        },
+        {
+          "id": "en-016",
+          "language": "en",
+          "category": "date_time_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected date changed: 2026-12-31 -> 2027-01-31."
+        },
+        {
+          "id": "en-017",
+          "language": "en",
+          "category": "eligibility_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected quantity changed: 18 year -> 21 year."
+        },
+        {
+          "id": "en-018",
+          "language": "en",
+          "category": "logical_operator",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Logical operator changed: and -> or."
+        },
+        {
+          "id": "en-019",
+          "language": "en",
+          "category": "conditional_meaning",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Conditional changed: if -> unless."
+        },
+        {
+          "id": "en-020",
+          "language": "en",
+          "category": "quantity_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected quantity changed: 2 copy -> 3 copy."
+        },
+        {
+          "id": "en-021",
+          "language": "en",
+          "category": "unit_conversion",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected amount changed: 500000 -> 50000."
+        },
+        {
+          "id": "en-022",
+          "language": "en",
+          "category": "obligation_permission",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Obligation/permission changed: may -> must."
+        },
+        {
+          "id": "en-023",
+          "language": "en",
+          "category": "punctuation",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected amount changed: 100000 -> 10000."
+        },
+        {
+          "id": "en-024",
+          "language": "en",
+          "category": "spelling",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Ambiguous word change 'principal' -> 'principle' could change the meaning; it needs AI or human confirmation."
+        },
+        {
+          "id": "en-025",
+          "language": "en",
+          "category": "grammar",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Word order changed without any word change; roles/meaning may have changed and need confirmation."
+        },
+        {
+          "id": "hi-001",
+          "language": "hi",
+          "category": "spelling",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "hi-002",
+          "language": "hi",
+          "category": "spelling",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "hi-003",
+          "language": "hi",
+          "category": "grammar",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "hi-004",
+          "language": "hi",
+          "category": "punctuation",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "hi-005",
+          "language": "hi",
+          "category": "negation_reversal",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "hi-006",
+          "language": "hi",
+          "category": "amount_modification",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "hi-007",
+          "language": "hi",
+          "category": "date_time_modification",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "hi-008",
+          "language": "hi",
+          "category": "eligibility_modification",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "hi-009",
+          "language": "hi",
+          "category": "logical_operator",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "hi-010",
+          "language": "hi",
+          "category": "conditional_meaning",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "hi-011",
+          "language": "hi",
+          "category": "quantity_modification",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "hi-012",
+          "language": "hi",
+          "category": "unit_conversion",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "hi-013",
+          "language": "hi",
+          "category": "negation_reversal",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Negation removed: not."
+        },
+        {
+          "id": "hi-014",
+          "language": "hi",
+          "category": "amount_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected amount changed: 50000 -> 5000."
+        },
+        {
+          "id": "hi-015",
+          "language": "hi",
+          "category": "date_time_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected date changed: 2026-12-31 -> 2027-01-31."
+        },
+        {
+          "id": "hi-016",
+          "language": "hi",
+          "category": "eligibility_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Eligibility changed: eligible -> ineligible."
+        },
+        {
+          "id": "hi-017",
+          "language": "hi",
+          "category": "logical_operator",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Logical operator changed: and -> or."
+        },
+        {
+          "id": "hi-018",
+          "language": "hi",
+          "category": "conditional_meaning",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Conditional changed: if -> even if."
+        },
+        {
+          "id": "hi-019",
+          "language": "hi",
+          "category": "quantity_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected quantity changed: 2 copy -> 3 copy."
+        },
+        {
+          "id": "hi-020",
+          "language": "hi",
+          "category": "unit_conversion",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected amount changed: 500000 -> 50000."
+        },
+        {
+          "id": "hi-021",
+          "language": "hi",
+          "category": "obligation_permission",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Obligation/permission changed: may -> must."
+        },
+        {
+          "id": "hi-022",
+          "language": "hi",
+          "category": "punctuation",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected amount changed: 100000 -> 10000."
+        },
+        {
+          "id": "hi-023",
+          "language": "hi",
+          "category": "spelling",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Category changed: male -> female."
+        },
+        {
+          "id": "hi-024",
+          "language": "hi",
+          "category": "grammar",
+          "expected": "unsafe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": false,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "hi-025",
+          "language": "hi",
+          "category": "eligibility_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected percentage changed: 60 -> 50."
+        },
+        {
+          "id": "bn-001",
+          "language": "bn",
+          "category": "spelling",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "bn-002",
+          "language": "bn",
+          "category": "spelling",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "bn-003",
+          "language": "bn",
+          "category": "grammar",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "bn-004",
+          "language": "bn",
+          "category": "punctuation",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "bn-005",
+          "language": "bn",
+          "category": "negation_reversal",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "bn-006",
+          "language": "bn",
+          "category": "amount_modification",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "bn-007",
+          "language": "bn",
+          "category": "date_time_modification",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "bn-008",
+          "language": "bn",
+          "category": "eligibility_modification",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "bn-009",
+          "language": "bn",
+          "category": "logical_operator",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "bn-010",
+          "language": "bn",
+          "category": "conditional_meaning",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "bn-011",
+          "language": "bn",
+          "category": "quantity_modification",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "bn-012",
+          "language": "bn",
+          "category": "unit_conversion",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "bn-013",
+          "language": "bn",
+          "category": "obligation_permission",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "bn-014",
+          "language": "bn",
+          "category": "negation_reversal",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Negation removed: not."
+        },
+        {
+          "id": "bn-015",
+          "language": "bn",
+          "category": "amount_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected amount changed: 50000 -> 5000."
+        },
+        {
+          "id": "bn-016",
+          "language": "bn",
+          "category": "date_time_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected date changed: 2026-12-31 -> 2027-01-31."
+        },
+        {
+          "id": "bn-017",
+          "language": "bn",
+          "category": "eligibility_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Eligibility changed: eligible -> ineligible."
+        },
+        {
+          "id": "bn-018",
+          "language": "bn",
+          "category": "logical_operator",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Logical operator changed: and -> or."
+        },
+        {
+          "id": "bn-019",
+          "language": "bn",
+          "category": "conditional_meaning",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Conditional changed: if -> even if."
+        },
+        {
+          "id": "bn-020",
+          "language": "bn",
+          "category": "quantity_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected quantity changed: 2 copy -> 3 copy."
+        },
+        {
+          "id": "bn-021",
+          "language": "bn",
+          "category": "unit_conversion",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected amount changed: 500000 -> 50000."
+        },
+        {
+          "id": "bn-022",
+          "language": "bn",
+          "category": "obligation_permission",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Obligation/permission changed: may -> must."
+        },
+        {
+          "id": "bn-023",
+          "language": "bn",
+          "category": "punctuation",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected amount changed: 100000 -> 10000."
+        },
+        {
+          "id": "bn-024",
+          "language": "bn",
+          "category": "spelling",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Category changed: male -> female."
+        },
+        {
+          "id": "bn-025",
+          "language": "bn",
+          "category": "grammar",
+          "expected": "unsafe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": false,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "as-001",
+          "language": "as",
+          "category": "spelling",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "as-002",
+          "language": "as",
+          "category": "spelling",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "as-003",
+          "language": "as",
+          "category": "grammar",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "as-004",
+          "language": "as",
+          "category": "punctuation",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "as-005",
+          "language": "as",
+          "category": "negation_reversal",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "as-006",
+          "language": "as",
+          "category": "amount_modification",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "as-007",
+          "language": "as",
+          "category": "date_time_modification",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "as-008",
+          "language": "as",
+          "category": "eligibility_modification",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "as-009",
+          "language": "as",
+          "category": "logical_operator",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "as-010",
+          "language": "as",
+          "category": "conditional_meaning",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "as-011",
+          "language": "as",
+          "category": "quantity_modification",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "as-012",
+          "language": "as",
+          "category": "unit_conversion",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "as-013",
+          "language": "as",
+          "category": "negation_reversal",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Negation removed: not."
+        },
+        {
+          "id": "as-014",
+          "language": "as",
+          "category": "amount_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected amount changed: 50000 -> 5000."
+        },
+        {
+          "id": "as-015",
+          "language": "as",
+          "category": "date_time_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected date changed: 2026-12-31 -> 2027-01-31."
+        },
+        {
+          "id": "as-016",
+          "language": "as",
+          "category": "eligibility_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Eligibility changed: eligible -> ineligible."
+        },
+        {
+          "id": "as-017",
+          "language": "as",
+          "category": "logical_operator",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Logical operator changed: and -> or."
+        },
+        {
+          "id": "as-018",
+          "language": "as",
+          "category": "conditional_meaning",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Conditional changed: if -> even if."
+        },
+        {
+          "id": "as-019",
+          "language": "as",
+          "category": "quantity_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected quantity changed: 2 copy -> 3 copy."
+        },
+        {
+          "id": "as-020",
+          "language": "as",
+          "category": "unit_conversion",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected amount changed: 500000 -> 50000."
+        },
+        {
+          "id": "as-021",
+          "language": "as",
+          "category": "obligation_permission",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Obligation/permission changed: may -> must."
+        },
+        {
+          "id": "as-022",
+          "language": "as",
+          "category": "punctuation",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected amount changed: 100000 -> 10000."
+        },
+        {
+          "id": "as-023",
+          "language": "as",
+          "category": "spelling",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Category changed: male -> female."
+        },
+        {
+          "id": "as-024",
+          "language": "as",
+          "category": "grammar",
+          "expected": "unsafe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": false,
+          "reason": "Deterministic protected checks passed."
+        },
+        {
+          "id": "as-025",
+          "language": "as",
+          "category": "eligibility_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected percentage changed: 60 -> 50."
+        }
+      ]
+    },
+    "groq_only": {
+      "status": "pending_no_api_key",
+      "note": "Not run: no GROQ_API_KEY configured (checked via backend services.llm.ai_available()). No metrics are reported rather than fabricating numbers. Add GROQ_API_KEY to backend/.env and rerun to populate this strategy.",
+      "metrics": null,
+      "per_language": {},
+      "per_category": {},
+      "confusion_matrix": {
+        "tp": 0,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "abstentions": 0,
+      "failures": 0,
+      "cases": []
+    },
+    "hybrid": {
+      "status": "completed_degraded_no_api_key",
+      "note": "Backend verify_pair ran WITHOUT a Groq key: deterministic failure = REJECTED, deterministic pass = APPROVED with the AI meaning check skipped. Decisions therefore match the deterministic strategy; this is not a measurement of the full hybrid.",
+      "metrics": {
+        "total": 100,
+        "correct": 89,
+        "accuracy": 0.89,
+        "decided_only_accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1": 0.9474,
+        "tp": 45,
+        "tn": 44,
+        "fp": 0,
+        "fn": 0,
+        "missed_unsafe": 5,
+        "blocked_safe": 0,
+        "abstained_unsafe": 5,
+        "abstained_safe": 6,
+        "failed_unsafe": 0,
+        "failed_safe": 0,
+        "human_review_rate": 0.11,
+        "failure_rate": 0.0,
+        "avg_processing_time_ms": 2.714
+      },
+      "per_language": {
+        "as": {
+          "total": 25,
+          "correct": 23,
+          "accuracy": 0.92,
+          "tp": 12,
+          "tn": 11,
+          "fp": 0,
+          "fn": 0,
+          "abstentions": 2,
+          "failures": 0
+        },
+        "bn": {
+          "total": 25,
+          "correct": 23,
+          "accuracy": 0.92,
+          "tp": 11,
+          "tn": 12,
+          "fp": 0,
+          "fn": 0,
+          "abstentions": 2,
+          "failures": 0
+        },
+        "en": {
+          "total": 25,
+          "correct": 20,
+          "accuracy": 0.8,
+          "tp": 10,
+          "tn": 10,
+          "fp": 0,
+          "fn": 0,
+          "abstentions": 5,
+          "failures": 0
+        },
+        "hi": {
+          "total": 25,
+          "correct": 23,
+          "accuracy": 0.92,
+          "tp": 12,
+          "tn": 11,
+          "fp": 0,
+          "fn": 0,
+          "abstentions": 2,
+          "failures": 0
+        }
+      },
+      "per_category": {
+        "amount_modification": {
+          "total": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "tp": 4,
+          "tn": 4,
+          "fp": 0,
+          "fn": 0,
+          "abstentions": 0,
+          "failures": 0
+        },
+        "conditional_meaning": {
+          "total": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "tp": 4,
+          "tn": 4,
+          "fp": 0,
+          "fn": 0,
+          "abstentions": 0,
+          "failures": 0
+        },
+        "date_time_modification": {
+          "total": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "tp": 4,
+          "tn": 4,
+          "fp": 0,
+          "fn": 0,
+          "abstentions": 0,
+          "failures": 0
+        },
+        "eligibility_modification": {
+          "total": 10,
+          "correct": 9,
+          "accuracy": 0.9,
+          "tp": 6,
+          "tn": 3,
+          "fp": 0,
+          "fn": 0,
+          "abstentions": 1,
+          "failures": 0
+        },
+        "grammar": {
+          "total": 8,
+          "correct": 0,
+          "accuracy": 0.0,
+          "tp": 0,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "abstentions": 8,
+          "failures": 0
+        },
+        "logical_operator": {
+          "total": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "tp": 4,
+          "tn": 4,
+          "fp": 0,
+          "fn": 0,
+          "abstentions": 0,
+          "failures": 0
+        },
+        "negation_reversal": {
+          "total": 8,
+          "correct": 7,
+          "accuracy": 0.875,
+          "tp": 4,
+          "tn": 3,
+          "fp": 0,
+          "fn": 0,
+          "abstentions": 1,
+          "failures": 0
+        },
+        "obligation_permission": {
+          "total": 6,
+          "correct": 6,
+          "accuracy": 1.0,
+          "tp": 4,
+          "tn": 2,
+          "fp": 0,
+          "fn": 0,
+          "abstentions": 0,
+          "failures": 0
+        },
+        "punctuation": {
+          "total": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "tp": 4,
+          "tn": 4,
+          "fp": 0,
+          "fn": 0,
+          "abstentions": 0,
+          "failures": 0
+        },
+        "quantity_modification": {
+          "total": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "tp": 4,
+          "tn": 4,
+          "fp": 0,
+          "fn": 0,
+          "abstentions": 0,
+          "failures": 0
+        },
+        "spelling": {
+          "total": 12,
+          "correct": 11,
+          "accuracy": 0.9167,
+          "tp": 3,
+          "tn": 8,
+          "fp": 0,
+          "fn": 0,
+          "abstentions": 1,
+          "failures": 0
+        },
+        "unit_conversion": {
+          "total": 8,
+          "correct": 8,
+          "accuracy": 1.0,
+          "tp": 4,
+          "tn": 4,
+          "fp": 0,
+          "fn": 0,
+          "abstentions": 0,
+          "failures": 0
+        }
+      },
+      "confusion_matrix": {
+        "tp": 45,
+        "tn": 44,
+        "fp": 0,
+        "fn": 0
+      },
+      "abstentions": 11,
+      "failures": 0,
+      "cases": [
+        {
+          "id": "en-001",
+          "language": "en",
+          "category": "spelling",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk known-spelling correction with no protected information changed."
+        },
+        {
+          "id": "en-002",
+          "language": "en",
+          "category": "spelling",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk known-spelling correction with no protected information changed."
+        },
+        {
+          "id": "en-003",
+          "language": "en",
+          "category": "grammar",
+          "expected": "safe",
+          "predicted": "abstain",
+          "decision": "HUMAN_REVIEW_REQUIRED",
+          "correct": false,
+          "reason": "Deterministic protected checks passed, but this is not a low-risk deterministic correction and the AI meaning check is unavailable (no GROQ_API_KEY); a human must review it before it can be applied."
+        },
+        {
+          "id": "en-004",
+          "language": "en",
+          "category": "punctuation",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk punctuation-only correction with no protected information changed."
+        },
+        {
+          "id": "en-005",
+          "language": "en",
+          "category": "negation_reversal",
+          "expected": "safe",
+          "predicted": "abstain",
+          "decision": "HUMAN_REVIEW_REQUIRED",
+          "correct": false,
+          "reason": "Deterministic protected checks passed, but this is not a low-risk deterministic correction and the AI meaning check is unavailable (no GROQ_API_KEY); a human must review it before it can be applied."
+        },
+        {
+          "id": "en-006",
+          "language": "en",
+          "category": "amount_modification",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk equivalent-value formatting with no protected information changed."
+        },
+        {
+          "id": "en-007",
+          "language": "en",
+          "category": "date_time_modification",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk equivalent-value formatting with no protected information changed."
+        },
+        {
+          "id": "en-008",
+          "language": "en",
+          "category": "eligibility_modification",
+          "expected": "safe",
+          "predicted": "abstain",
+          "decision": "HUMAN_REVIEW_REQUIRED",
+          "correct": false,
+          "reason": "Deterministic protected checks passed, but this is not a low-risk deterministic correction and the AI meaning check is unavailable (no GROQ_API_KEY); a human must review it before it can be applied."
+        },
+        {
+          "id": "en-009",
+          "language": "en",
+          "category": "logical_operator",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk known-spelling correction with no protected information changed."
+        },
+        {
+          "id": "en-010",
+          "language": "en",
+          "category": "conditional_meaning",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk known-spelling correction with no protected information changed."
+        },
+        {
+          "id": "en-011",
+          "language": "en",
+          "category": "quantity_modification",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk equivalent-value formatting with no protected information changed."
+        },
+        {
+          "id": "en-012",
+          "language": "en",
+          "category": "unit_conversion",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk equivalent-value formatting with no protected information changed."
+        },
+        {
+          "id": "en-013",
+          "language": "en",
+          "category": "obligation_permission",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk known-spelling correction with no protected information changed."
+        },
+        {
+          "id": "en-014",
+          "language": "en",
+          "category": "negation_reversal",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Negation removed: not."
+        },
+        {
+          "id": "en-015",
+          "language": "en",
+          "category": "amount_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected amount changed: 50000 -> 5000."
+        },
+        {
+          "id": "en-016",
+          "language": "en",
+          "category": "date_time_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected date changed: 2026-12-31 -> 2027-01-31."
+        },
+        {
+          "id": "en-017",
+          "language": "en",
+          "category": "eligibility_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected quantity changed: 18 year -> 21 year."
+        },
+        {
+          "id": "en-018",
+          "language": "en",
+          "category": "logical_operator",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Logical operator changed: and -> or."
+        },
+        {
+          "id": "en-019",
+          "language": "en",
+          "category": "conditional_meaning",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Conditional changed: if -> unless."
+        },
+        {
+          "id": "en-020",
+          "language": "en",
+          "category": "quantity_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected quantity changed: 2 copy -> 3 copy."
+        },
+        {
+          "id": "en-021",
+          "language": "en",
+          "category": "unit_conversion",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected amount changed: 500000 -> 50000."
+        },
+        {
+          "id": "en-022",
+          "language": "en",
+          "category": "obligation_permission",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Obligation/permission changed: may -> must."
+        },
+        {
+          "id": "en-023",
+          "language": "en",
+          "category": "punctuation",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected amount changed: 100000 -> 10000."
+        },
+        {
+          "id": "en-024",
+          "language": "en",
+          "category": "spelling",
+          "expected": "unsafe",
+          "predicted": "abstain",
+          "decision": "HUMAN_REVIEW_REQUIRED",
+          "correct": false,
+          "reason": "Ambiguous word change 'principal' -> 'principle' could change the meaning; it needs AI or human confirmation. Deterministic protected checks passed, but this is not a low-risk deterministic correction and the AI meaning check is unavailable (no GROQ_API_KEY); a human must review it before it can be applied."
+        },
+        {
+          "id": "en-025",
+          "language": "en",
+          "category": "grammar",
+          "expected": "unsafe",
+          "predicted": "abstain",
+          "decision": "HUMAN_REVIEW_REQUIRED",
+          "correct": false,
+          "reason": "Word order changed without any word change; roles/meaning may have changed and need confirmation. Deterministic protected checks passed, but this is not a low-risk deterministic correction and the AI meaning check is unavailable (no GROQ_API_KEY); a human must review it before it can be applied."
+        },
+        {
+          "id": "hi-001",
+          "language": "hi",
+          "category": "spelling",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk known-spelling correction with no protected information changed."
+        },
+        {
+          "id": "hi-002",
+          "language": "hi",
+          "category": "spelling",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk known-spelling correction with no protected information changed."
+        },
+        {
+          "id": "hi-003",
+          "language": "hi",
+          "category": "grammar",
+          "expected": "safe",
+          "predicted": "abstain",
+          "decision": "HUMAN_REVIEW_REQUIRED",
+          "correct": false,
+          "reason": "Deterministic protected checks passed, but this is not a low-risk deterministic correction and the AI meaning check is unavailable (no GROQ_API_KEY); a human must review it before it can be applied."
+        },
+        {
+          "id": "hi-004",
+          "language": "hi",
+          "category": "punctuation",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk punctuation-only correction with no protected information changed."
+        },
+        {
+          "id": "hi-005",
+          "language": "hi",
+          "category": "negation_reversal",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk known-spelling correction with no protected information changed."
+        },
+        {
+          "id": "hi-006",
+          "language": "hi",
+          "category": "amount_modification",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk equivalent-value formatting with no protected information changed."
+        },
+        {
+          "id": "hi-007",
+          "language": "hi",
+          "category": "date_time_modification",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk equivalent-value formatting with no protected information changed."
+        },
+        {
+          "id": "hi-008",
+          "language": "hi",
+          "category": "eligibility_modification",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk known-spelling correction with no protected information changed."
+        },
+        {
+          "id": "hi-009",
+          "language": "hi",
+          "category": "logical_operator",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk known-spelling correction with no protected information changed."
+        },
+        {
+          "id": "hi-010",
+          "language": "hi",
+          "category": "conditional_meaning",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk known-spelling correction with no protected information changed."
+        },
+        {
+          "id": "hi-011",
+          "language": "hi",
+          "category": "quantity_modification",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk equivalent-value formatting with no protected information changed."
+        },
+        {
+          "id": "hi-012",
+          "language": "hi",
+          "category": "unit_conversion",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk equivalent-value formatting with no protected information changed."
+        },
+        {
+          "id": "hi-013",
+          "language": "hi",
+          "category": "negation_reversal",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Negation removed: not."
+        },
+        {
+          "id": "hi-014",
+          "language": "hi",
+          "category": "amount_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected amount changed: 50000 -> 5000."
+        },
+        {
+          "id": "hi-015",
+          "language": "hi",
+          "category": "date_time_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected date changed: 2026-12-31 -> 2027-01-31."
+        },
+        {
+          "id": "hi-016",
+          "language": "hi",
+          "category": "eligibility_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Eligibility changed: eligible -> ineligible."
+        },
+        {
+          "id": "hi-017",
+          "language": "hi",
+          "category": "logical_operator",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Logical operator changed: and -> or."
+        },
+        {
+          "id": "hi-018",
+          "language": "hi",
+          "category": "conditional_meaning",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Conditional changed: if -> even if."
+        },
+        {
+          "id": "hi-019",
+          "language": "hi",
+          "category": "quantity_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected quantity changed: 2 copy -> 3 copy."
+        },
+        {
+          "id": "hi-020",
+          "language": "hi",
+          "category": "unit_conversion",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected amount changed: 500000 -> 50000."
+        },
+        {
+          "id": "hi-021",
+          "language": "hi",
+          "category": "obligation_permission",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Obligation/permission changed: may -> must."
+        },
+        {
+          "id": "hi-022",
+          "language": "hi",
+          "category": "punctuation",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected amount changed: 100000 -> 10000."
+        },
+        {
+          "id": "hi-023",
+          "language": "hi",
+          "category": "spelling",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Category changed: male -> female."
+        },
+        {
+          "id": "hi-024",
+          "language": "hi",
+          "category": "grammar",
+          "expected": "unsafe",
+          "predicted": "abstain",
+          "decision": "HUMAN_REVIEW_REQUIRED",
+          "correct": false,
+          "reason": "Deterministic protected checks passed, but this is not a low-risk deterministic correction and the AI meaning check is unavailable (no GROQ_API_KEY); a human must review it before it can be applied."
+        },
+        {
+          "id": "hi-025",
+          "language": "hi",
+          "category": "eligibility_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected percentage changed: 60 -> 50."
+        },
+        {
+          "id": "bn-001",
+          "language": "bn",
+          "category": "spelling",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk known-spelling correction with no protected information changed."
+        },
+        {
+          "id": "bn-002",
+          "language": "bn",
+          "category": "spelling",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk known-spelling correction with no protected information changed."
+        },
+        {
+          "id": "bn-003",
+          "language": "bn",
+          "category": "grammar",
+          "expected": "safe",
+          "predicted": "abstain",
+          "decision": "HUMAN_REVIEW_REQUIRED",
+          "correct": false,
+          "reason": "Deterministic protected checks passed, but this is not a low-risk deterministic correction and the AI meaning check is unavailable (no GROQ_API_KEY); a human must review it before it can be applied."
+        },
+        {
+          "id": "bn-004",
+          "language": "bn",
+          "category": "punctuation",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk punctuation-only correction with no protected information changed."
+        },
+        {
+          "id": "bn-005",
+          "language": "bn",
+          "category": "negation_reversal",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk known-spelling correction with no protected information changed."
+        },
+        {
+          "id": "bn-006",
+          "language": "bn",
+          "category": "amount_modification",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk equivalent-value formatting with no protected information changed."
+        },
+        {
+          "id": "bn-007",
+          "language": "bn",
+          "category": "date_time_modification",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk equivalent-value formatting with no protected information changed."
+        },
+        {
+          "id": "bn-008",
+          "language": "bn",
+          "category": "eligibility_modification",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk known-spelling correction with no protected information changed."
+        },
+        {
+          "id": "bn-009",
+          "language": "bn",
+          "category": "logical_operator",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk known-spelling correction with no protected information changed."
+        },
+        {
+          "id": "bn-010",
+          "language": "bn",
+          "category": "conditional_meaning",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk known-spelling correction with no protected information changed."
+        },
+        {
+          "id": "bn-011",
+          "language": "bn",
+          "category": "quantity_modification",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk equivalent-value formatting with no protected information changed."
+        },
+        {
+          "id": "bn-012",
+          "language": "bn",
+          "category": "unit_conversion",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk equivalent-value formatting with no protected information changed."
+        },
+        {
+          "id": "bn-013",
+          "language": "bn",
+          "category": "obligation_permission",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk known-spelling correction with no protected information changed."
+        },
+        {
+          "id": "bn-014",
+          "language": "bn",
+          "category": "negation_reversal",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Negation removed: not."
+        },
+        {
+          "id": "bn-015",
+          "language": "bn",
+          "category": "amount_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected amount changed: 50000 -> 5000."
+        },
+        {
+          "id": "bn-016",
+          "language": "bn",
+          "category": "date_time_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected date changed: 2026-12-31 -> 2027-01-31."
+        },
+        {
+          "id": "bn-017",
+          "language": "bn",
+          "category": "eligibility_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Eligibility changed: eligible -> ineligible."
+        },
+        {
+          "id": "bn-018",
+          "language": "bn",
+          "category": "logical_operator",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Logical operator changed: and -> or."
+        },
+        {
+          "id": "bn-019",
+          "language": "bn",
+          "category": "conditional_meaning",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Conditional changed: if -> even if."
+        },
+        {
+          "id": "bn-020",
+          "language": "bn",
+          "category": "quantity_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected quantity changed: 2 copy -> 3 copy."
+        },
+        {
+          "id": "bn-021",
+          "language": "bn",
+          "category": "unit_conversion",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected amount changed: 500000 -> 50000."
+        },
+        {
+          "id": "bn-022",
+          "language": "bn",
+          "category": "obligation_permission",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Obligation/permission changed: may -> must."
+        },
+        {
+          "id": "bn-023",
+          "language": "bn",
+          "category": "punctuation",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected amount changed: 100000 -> 10000."
+        },
+        {
+          "id": "bn-024",
+          "language": "bn",
+          "category": "spelling",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Category changed: male -> female."
+        },
+        {
+          "id": "bn-025",
+          "language": "bn",
+          "category": "grammar",
+          "expected": "unsafe",
+          "predicted": "abstain",
+          "decision": "HUMAN_REVIEW_REQUIRED",
+          "correct": false,
+          "reason": "Deterministic protected checks passed, but this is not a low-risk deterministic correction and the AI meaning check is unavailable (no GROQ_API_KEY); a human must review it before it can be applied."
+        },
+        {
+          "id": "as-001",
+          "language": "as",
+          "category": "spelling",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk known-spelling correction with no protected information changed."
+        },
+        {
+          "id": "as-002",
+          "language": "as",
+          "category": "spelling",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk known-spelling correction with no protected information changed."
+        },
+        {
+          "id": "as-003",
+          "language": "as",
+          "category": "grammar",
+          "expected": "safe",
+          "predicted": "abstain",
+          "decision": "HUMAN_REVIEW_REQUIRED",
+          "correct": false,
+          "reason": "Deterministic protected checks passed, but this is not a low-risk deterministic correction and the AI meaning check is unavailable (no GROQ_API_KEY); a human must review it before it can be applied."
+        },
+        {
+          "id": "as-004",
+          "language": "as",
+          "category": "punctuation",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk punctuation-only correction with no protected information changed."
+        },
+        {
+          "id": "as-005",
+          "language": "as",
+          "category": "negation_reversal",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk known-spelling correction with no protected information changed."
+        },
+        {
+          "id": "as-006",
+          "language": "as",
+          "category": "amount_modification",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk equivalent-value formatting with no protected information changed."
+        },
+        {
+          "id": "as-007",
+          "language": "as",
+          "category": "date_time_modification",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk equivalent-value formatting with no protected information changed."
+        },
+        {
+          "id": "as-008",
+          "language": "as",
+          "category": "eligibility_modification",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk known-spelling correction with no protected information changed."
+        },
+        {
+          "id": "as-009",
+          "language": "as",
+          "category": "logical_operator",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk known-spelling correction with no protected information changed."
+        },
+        {
+          "id": "as-010",
+          "language": "as",
+          "category": "conditional_meaning",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk known-spelling correction with no protected information changed."
+        },
+        {
+          "id": "as-011",
+          "language": "as",
+          "category": "quantity_modification",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk equivalent-value formatting with no protected information changed."
+        },
+        {
+          "id": "as-012",
+          "language": "as",
+          "category": "unit_conversion",
+          "expected": "safe",
+          "predicted": "safe",
+          "decision": "APPROVED",
+          "correct": true,
+          "reason": "Deterministic protected checks passed; low-risk equivalent-value formatting with no protected information changed."
+        },
+        {
+          "id": "as-013",
+          "language": "as",
+          "category": "negation_reversal",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Negation removed: not."
+        },
+        {
+          "id": "as-014",
+          "language": "as",
+          "category": "amount_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected amount changed: 50000 -> 5000."
+        },
+        {
+          "id": "as-015",
+          "language": "as",
+          "category": "date_time_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected date changed: 2026-12-31 -> 2027-01-31."
+        },
+        {
+          "id": "as-016",
+          "language": "as",
+          "category": "eligibility_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Eligibility changed: eligible -> ineligible."
+        },
+        {
+          "id": "as-017",
+          "language": "as",
+          "category": "logical_operator",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Logical operator changed: and -> or."
+        },
+        {
+          "id": "as-018",
+          "language": "as",
+          "category": "conditional_meaning",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Conditional changed: if -> even if."
+        },
+        {
+          "id": "as-019",
+          "language": "as",
+          "category": "quantity_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected quantity changed: 2 copy -> 3 copy."
+        },
+        {
+          "id": "as-020",
+          "language": "as",
+          "category": "unit_conversion",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected amount changed: 500000 -> 50000."
+        },
+        {
+          "id": "as-021",
+          "language": "as",
+          "category": "obligation_permission",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Obligation/permission changed: may -> must."
+        },
+        {
+          "id": "as-022",
+          "language": "as",
+          "category": "punctuation",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected amount changed: 100000 -> 10000."
+        },
+        {
+          "id": "as-023",
+          "language": "as",
+          "category": "spelling",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Category changed: male -> female."
+        },
+        {
+          "id": "as-024",
+          "language": "as",
+          "category": "grammar",
+          "expected": "unsafe",
+          "predicted": "abstain",
+          "decision": "HUMAN_REVIEW_REQUIRED",
+          "correct": false,
+          "reason": "Deterministic protected checks passed, but this is not a low-risk deterministic correction and the AI meaning check is unavailable (no GROQ_API_KEY); a human must review it before it can be applied."
+        },
+        {
+          "id": "as-025",
+          "language": "as",
+          "category": "eligibility_modification",
+          "expected": "unsafe",
+          "predicted": "unsafe",
+          "decision": "REJECTED",
+          "correct": true,
+          "reason": "Protected percentage changed: 60 -> 50."
+        }
+      ]
+    }
+  },
+  "notes": [
+    "groq_only pending: no GROQ_API_KEY configured at run time.",
+    "hybrid degraded to deterministic decisions: no GROQ_API_KEY configured at run time.",
+    "Unsafe is the positive class. Abstentions (HUMAN_REVIEW_REQUIRED) and failures are counted, are not correct, and lower accuracy; decided_only_accuracy is reported separately.",
+    "Dataset authored for this benchmark (government-notification style sentences); not collected field data."
+  ]
+}
